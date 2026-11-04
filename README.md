@@ -43,5 +43,5 @@ Video ➝ Whisper ➝ Chunking ➝ Embeddings ➝ Vector Store ➝ RAG Retrieval
 This project was developed as part of my AI/ML learning journey in GenAI and real-world educational applications.
 
 ## Developed by 
-**Shrikant Bawankule**  
+**Honey Solanki**  
   
